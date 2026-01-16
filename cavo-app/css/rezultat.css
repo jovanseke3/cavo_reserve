@@ -1,0 +1,59 @@
+/* WRAPPER */
+.rezultati {
+    margin: 2cm;
+}
+
+/* KARTICA */
+.card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.25);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    color: #fff;
+}
+
+/* SLIKA LEVO */
+.slika img {
+    width: 100px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* INFORMACIJE */
+.informacije {
+    flex: 1;
+}
+
+.informacije h3 {
+    margin: 0 0 8px 0;
+}
+
+/* AKCIJA DESNO */
+.akcija {
+    text-align: right;
+}
+
+.cena {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.btn {
+    padding: 8px 16px;
+    background: #0066ff;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}

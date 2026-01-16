@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<title>CavoReserve</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/pocetna.css">
+
+<style>
+        body {
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            /* POZADINSKA SLIKA */
+            background-image: 
+                linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+                url("slike/4.jpg");
+            background-size: cover;
+            background-position: center;
+        }
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <img src="slike/cavologo-removebg-preview.png" alt="Logo">
+    </div>
+    <nav>
+        <ul>
+            <li><a href="pocetna.html">Početna</a></li>
+            <li><a href="otkazivanje.php">Otkazivanje</a></li>
+            <li><a href="refundacija.php">Refundacija</a></li>
+            <li><a href="moje_rezervacije.php">Moje rezervacije</a></li>
+        </ul>
+    </nav>
+</header>
+<form action="rezultat.php" method="post">
+<div class="booking-container">
+    <h2>Pronađi savršenu destinaciju</h2>
+
+    <div class="row">
+        <div class="field">
+            <label>Destinacija</label>
+            <input type="text" name="adresa" placeholder="Grad">
+        </div>
+        <div class="field">
+            <label>Tip smestaja</label>
+            <select name="tip">
+                <option value="Sve">Sve</option>
+                <option value="Kuca">Kuca</option>
+                <option value="Apartman">Apartman</option>
+                <option value="Stan">Stan</option>
+                <option value="Vila">Vila</option>
+                <option value="Hotel">Hotel</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="field">
+            <label>Datum dolaska</label>
+            <input type="date" name="dolazak">
+        </div>
+        <div class="field">
+            <label>Datum odlaska</label>
+            <input type="date" name="odlazak">
+        </div>
+    </div>
+
+    <div class="bottom-row">
+        <div class="people-counter"> Kapacitet:
+    <button type="button" id="minus">−</button>
+
+    <span id="brojOsoba">1</span>
+
+    <button type="button" id="plus">+</button>
+
+    <input type="hidden" name="kapacitet" id="osobeInput" value="1">
+        </div>
+        <button class="submit-btn">Pretraži</button>
+    </div>
+</div>
+</form>
+
+<script src="js/pocetna.js"></script>
+</body>
+</html>

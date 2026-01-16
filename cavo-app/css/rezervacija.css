@@ -1,0 +1,28 @@
+.container{
+    width:80%;
+    margin:100px auto;
+    display:flex;
+    gap:40px;
+}
+.box{
+    flex:1;
+    padding:25px;
+    border-radius:20px;
+    background: rgba(255,255,255,0.25);
+    backdrop-filter: blur(12px);
+    color:#fff;
+}
+img{
+    width:100%;
+    border-radius:15px;
+    margin-bottom:15px;
+}
+button{
+    padding:10px 18px;
+    margin-right:10px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+.potvrdi{ background:#0066ff; color:white; }
+.odustani{ background:#999; }

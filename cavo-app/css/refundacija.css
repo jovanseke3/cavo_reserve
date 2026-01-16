@@ -1,0 +1,42 @@
+/* HEADER */
+header{
+    padding:15px 50px;
+    background:rgba(0,0,0,0.4);
+    backdrop-filter:blur(10px);
+    display:flex;
+    align-items:center;
+}
+header img{ height:50px; }
+nav{ margin-left:auto; }
+nav ul{ list-style:none; display:flex; gap:25px; }
+nav a{ color:white; text-decoration:none; font-weight:600; }
+
+/* KONTEJNER */
+.container{
+    width:80%;
+    margin:80px auto;
+    background:rgba(255,255,255,0.25);
+    backdrop-filter:blur(12px);
+    border-radius:20px;
+    padding:30px;
+}
+
+/* RED REZERVACIJE */
+.rez-row{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:10px;
+    margin-bottom:10px;
+    background:rgba(255,255,255,0.15);
+    border-radius:10px;
+}
+
+button{
+    padding:10px 18px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    background:#0066ff;
+    color:white;
+}

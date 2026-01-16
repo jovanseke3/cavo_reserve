@@ -1,0 +1,43 @@
+.container{
+    width:80%;
+    margin:100px auto;
+    padding:30px;
+    background: rgba(255,255,255,0.25);
+    backdrop-filter: blur(12px);
+    border-radius:20px;
+}
+
+table{
+    width:100%;
+    border-collapse: collapse;
+}
+
+th, td{
+    padding:10px;
+    border-bottom:1px solid rgba(255,255,255,0.3);
+    text-align:center;
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    border-radius:8px;
+    color:white;
+    cursor:pointer;
+}
+
+.otkazi{
+    background:#ff4444;
+}
+
+.nazad{
+    background:#666;
+    text-decoration:none;
+    padding:10px 20px;
+    border-radius:8px;
+    color:white;
+}
+
+.pravila{
+    margin-bottom:25px;
+}
