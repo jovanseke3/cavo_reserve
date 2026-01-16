@@ -21,4 +21,4 @@ This is a web application for managing reservations with basic CRUD functionalit
 3. Open the project in your browser  
 
 ## Author
-Jovan Seke
+Jovan Seke & Jovana Vuković
